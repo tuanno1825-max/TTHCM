@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn thi Tư tưởng Hồ Chí Minh (Kỳ thi T12/2026)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23B91C1C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='bold' fill='white'%3ET%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#ly-thuyet" id="brand-link" aria-label="Ôn thi TTHCM">
+        Ôn thi TTHCM
+      </a>
+
+      <nav class="main-nav" role="tablist" aria-label="Chế độ ôn tập">
+        <button
+          class="nav-tab is-active"
+          type="button"
+          role="tab"
+          id="tab-btn-theory"
+          aria-selected="true"
+          aria-controls="view-theory"
+          data-tab="theory"
+        >Lý thuyết</button>
+        <button
+          class="nav-tab"
+          type="button"
+          role="tab"
+          id="tab-btn-apply"
+          aria-selected="false"
+          aria-controls="view-apply"
+          data-tab="apply"
+        >Vận dụng</button>
+        <button
+          class="nav-tab"
+          type="button"
+          role="tab"
+          id="tab-btn-flash"
+          aria-selected="false"
+          aria-controls="view-flash"
+          data-tab="flash"
+        >Flashcard</button>
+        <button
+          class="nav-tab"
+          type="button"
+          role="tab"
+          id="tab-btn-exam"
+          aria-selected="false"
+          aria-controls="view-exam"
+          data-tab="exam"
+        >Thi thử</button>
+      </nav>
+
+      <div class="header-meta">
+        <span class="progress-summary" id="header-progress">0/6 lý thuyết</span>
+        <button
+          class="theme-toggle"
+          type="button"
+          id="theme-toggle"
+          aria-label="Chuyển giao diện sáng hoặc tối"
+          title="Chuyển giao diện sáng / tối"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="next-step-bar" id="next-step-bar" aria-label="Gợi ý bước học tiếp theo">
+      <div class="next-step-info">
+        <p class="next-step-text" id="next-step-text"></p>
+        <div class="next-step-progress" aria-hidden="true">
+          <div class="next-step-progress-fill" id="next-step-progress-fill"></div>
+        </div>
+      </div>
+      <div class="next-step-actions">
+        <button type="button" class="primary-btn" id="next-step-go-btn">Làm ngay</button>
+        <button type="button" class="text-action" id="next-step-done-btn" hidden>Đánh dấu xong</button>
+      </div>
+    </section>
+
+    <!-- TAB 1: LÝ THUYẾT -->
+    <section class="view-panel is-active" id="view-theory" role="tabpanel" aria-labelledby="tab-btn-theory">
+      <div class="study-layout">
+        <aside class="study-sidebar" aria-label="Danh sách câu lý thuyết và lộ trình">
+          <div class="sidebar-block">
+            <h2 class="sidebar-title">Sáu câu lý thuyết</h2>
+            <p class="sidebar-caption" id="theory-sidebar-progress">Đã thuộc 0 trên 6 câu</p>
+            <div class="topic-list" id="theory-topic-list" role="listbox" aria-label="Chọn câu lý thuyết"></div>
+          </div>
+
+          <div class="sidebar-block study-plan-block">
+            <h2 class="sidebar-title">Lộ trình năm ngày</h2>
+            <p class="sidebar-caption" id="plan-sidebar-progress">Hoàn thành 0 trên 5 ngày</p>
+            <div class="plan-list" id="study-plan-list"></div>
+          </div>
+        </aside>
+
+        <article class="study-content" id="theory-article" aria-live="polite">
+          <div class="content-header">
+            <h1 class="question-title" id="theory-title"></h1>
+            <p class="question-subtitle" id="theory-meta"></p>
+            <p class="mnemonic-line" id="theory-mnemonic"></p>
+          </div>
+
+          <div class="toolbar">
+            <div class="segmented" role="radiogroup" aria-label="Chế độ hiển thị lý thuyết">
+              <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-theory-mode="full">Bản chuẩn đầy đủ</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-theory-mode="outline">Sườn ý giảng viên</button>
+            </div>
+
+            <div class="toolbar-actions">
+              <label class="switch-control">
+                <input type="checkbox" id="theory-cloze-toggle" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span class="switch-label">Che từ khóa và trích dẫn</span>
+              </label>
+
+              <button type="button" class="text-action" id="theory-reveal-all" hidden>Hiện tất cả</button>
+            </div>
+          </div>
+
+          <div class="prose-container" id="theory-body"></div>
+
+          <footer class="article-footer">
+            <div class="status-group">
+              <span class="control-caption">Trạng thái câu này</span>
+              <div class="segmented segmented-compact" id="theory-status-group" role="radiogroup" aria-label="Trạng thái học câu lý thuyết">
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-status="todo">Chưa học</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-status="learning">Đang ôn</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-status="done">Đã thuộc</button>
+              </div>
+            </div>
+
+            <div class="article-links">
+              <button type="button" class="inline-link" id="theory-go-apply">Xem bài vận dụng tương ứng</button>
+              <button type="button" class="inline-link" id="theory-go-flash">Ôn Flashcard câu này</button>
+              <button type="button" class="inline-link" id="theory-practice-btn">Luyện viết câu này</button>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 2: VẬN DỤNG -->
+    <section class="view-panel" id="view-apply" role="tabpanel" aria-labelledby="tab-btn-apply" hidden>
+      <div class="study-layout">
+        <aside class="study-sidebar" aria-label="Danh sách câu vận dụng">
+          <div class="sidebar-block">
+            <h2 class="sidebar-title">Năm câu vận dụng</h2>
+            <p class="sidebar-caption" id="apply-sidebar-progress">Đã thuộc 0 trên 5 câu</p>
+            <div class="topic-list" id="apply-topic-list" role="listbox" aria-label="Chọn câu vận dụng"></div>
+            <p class="sidebar-note">Chuyên đề Nhà nước trong sạch, vững mạnh không có câu vận dụng trong đề cương T12/2026.</p>
+          </div>
+        </aside>
+
+        <article class="study-content" id="apply-article" aria-live="polite">
+          <div class="content-header">
+            <h1 class="question-title" id="apply-title"></h1>
+            <p class="question-subtitle" id="apply-meta"></p>
+          </div>
+
+          <div class="toolbar">
+            <div class="segmented" role="radiogroup" aria-label="Chế độ hiển thị vận dụng">
+              <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-apply-mode="framework">Khung ba bước dễ nhớ</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-apply-mode="sample">Bài mẫu hoàn chỉnh</button>
+            </div>
+
+            <div class="toolbar-actions">
+              <label class="switch-control">
+                <input type="checkbox" id="apply-cloze-toggle" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span class="switch-label">Che ý chính</span>
+              </label>
+
+              <button type="button" class="text-action" id="apply-reveal-all" hidden>Hiện tất cả</button>
+            </div>
+          </div>
+
+          <div class="prose-container" id="apply-body"></div>
+
+          <footer class="article-footer">
+            <div class="status-group">
+              <span class="control-caption">Trạng thái câu này</span>
+              <div class="segmented segmented-compact" id="apply-status-group" role="radiogroup" aria-label="Trạng thái học câu vận dụng">
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-status="todo">Chưa học</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-status="learning">Đang ôn</button>
+                <button type="button" class="seg-btn" role="radio" aria-checked="false" data-status="done">Đã thuộc</button>
+              </div>
+            </div>
+
+            <div class="article-links">
+              <button type="button" class="inline-link" id="apply-go-theory">Xem lại lý thuyết gốc</button>
+              <button type="button" class="inline-link" id="apply-practice-btn">Luyện viết câu này</button>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 3: FLASHCARD -->
+    <section class="view-panel" id="view-flash" role="tabpanel" aria-labelledby="tab-btn-flash" hidden>
+      <div class="flash-stage">
+        <div class="flash-header">
+          <h1 class="stage-title">Ôn nhanh trích dẫn và ý barem</h1>
+          <p class="stage-subtitle">Nhấn vào thẻ hoặc phím Space để lật; dùng phím mũi tên trái và phải để chuyển thẻ.</p>
+        </div>
+
+        <div class="flash-controls">
+          <div class="flash-filter-pair">
+            <label class="sr-only" for="flash-topic-select">Chọn chuyên đề Flashcard</label>
+            <select id="flash-topic-select" class="select-input flash-topic-select"></select>
+
+            <div class="segmented" role="radiogroup" aria-label="Lọc loại flashcard">
+              <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-flash-filter="all">Tất cả</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-flash-filter="quote">Trích dẫn của Bác</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-flash-filter="rubric">Khung ý và barem</button>
+            </div>
+          </div>
+
+          <span class="flash-counter" id="flash-counter">1 / 17</span>
+        </div>
+
+        <div class="flashcard-wrap">
+          <div
+            class="flashcard"
+            id="flashcard"
+            role="button"
+            tabindex="0"
+            aria-label="Lật thẻ flashcard"
+          >
+            <div class="flashcard-face flashcard-front">
+              <span class="flash-kind" id="flash-front-kind"></span>
+              <p class="flash-prompt" id="flash-front-text"></p>
+              <span class="flash-hint">Chạm để xem đáp án</span>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <span class="flash-kind" id="flash-back-kind"></span>
+              <p class="flash-answer" id="flash-back-text"></p>
+              <p class="flash-source" id="flash-back-source"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flash-actions">
+          <button type="button" class="nav-arrow-btn" id="flash-prev" aria-label="Thẻ trước">Thẻ trước</button>
+
+          <div class="segmented segmented-compact" id="flash-mark-group" role="radiogroup" aria-label="Đánh giá mức độ nhớ">
+            <button type="button" class="seg-btn" role="radio" aria-checked="false" data-flash-mark="review">Cần ôn lại</button>
+            <button type="button" class="seg-btn" role="radio" aria-checked="false" data-flash-mark="known">Đã nhớ</button>
+          </div>
+
+          <button type="button" class="nav-arrow-btn" id="flash-next" aria-label="Thẻ tiếp theo">Thẻ tiếp</button>
+        </div>
+
+        <p class="flash-progress-line" id="flash-known-summary">Đã nhớ 0 trên 16 thẻ</p>
+      </div>
+    </section>
+
+    <!-- TAB 4: THI THỬ -->
+    <section class="view-panel" id="view-exam" role="tabpanel" aria-labelledby="tab-btn-exam" hidden>
+      <div class="exam-stage">
+        <div class="exam-header">
+          <h1 class="stage-title">Phòng thi thử theo đề cương T12/2026</h1>
+          <p class="stage-subtitle">Chọn luyện nhanh một câu hoặc bốc đề hai câu giống cấu trúc thi 60 phút, sau đó copy trọn bộ gửi NotebookLM chấm điểm.</p>
+        </div>
+
+        <div class="exam-setup-bar">
+          <div class="segmented" role="radiogroup" aria-label="Chế độ thi thử">
+            <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-exam-mode="single">Luyện một câu (25 phút)</button>
+            <button type="button" class="seg-btn" role="radio" aria-checked="false" data-exam-mode="full">Thi đủ đề hai câu (60 phút)</button>
+          </div>
+
+          <div class="exam-picker" id="exam-single-picker">
+            <label class="sr-only" for="exam-question-select">Chọn câu hỏi luyện tập</label>
+            <select id="exam-question-select" class="select-input"></select>
+            <button type="button" class="ghost-btn" id="exam-random-btn">Bốc ngẫu nhiên</button>
+          </div>
+
+          <div class="exam-picker" id="exam-full-picker" hidden>
+            <button type="button" class="ghost-btn" id="exam-draw-full-btn">Bốc đề ngẫu nhiên mới</button>
+          </div>
+        </div>
+
+        <div class="exam-timer-bar">
+          <div class="timer-display" id="exam-timer" aria-live="off">25:00</div>
+          <div class="timer-controls">
+            <button type="button" class="ghost-btn" id="timer-start-btn">Bắt đầu</button>
+            <button type="button" class="ghost-btn" id="timer-pause-btn" hidden>Tạm dừng</button>
+            <button type="button" class="ghost-btn" id="timer-reset-btn">Đặt lại</button>
+          </div>
+          <div class="word-stat" id="exam-word-stat">0 từ</div>
+        </div>
+
+        <div class="exam-prompt-box" id="exam-prompt-box"></div>
+
+        <div class="exam-editor-grid" id="exam-editor-grid"></div>
+
+        <div class="exam-submit-bar">
+          <button type="button" class="primary-btn" id="copy-notebooklm-btn">Copy đề và bài làm cho NotebookLM</button>
+          <button type="button" class="ghost-btn" id="toggle-reference-btn" aria-expanded="false">Hiện đáp án đối chiếu</button>
+          <button type="button" class="text-action" id="clear-draft-btn">Xóa nháp đề này</button>
+        </div>
+        <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+
+        <div class="reference-panel" id="exam-reference-panel" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
