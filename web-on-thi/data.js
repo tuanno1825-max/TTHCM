@@ -50,31 +50,32 @@ window.TTHCM_DATA = {
         </ul>
       `,
       outlineHtml: `
-        <h3>a. Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm</h3>
+        <h3>a. Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc</h3>
         <ul>
-          <li>Sự sáng tạo của Hồ Chí Minh: tiếp cận vấn đề độc lập dân tộc từ <span class="cloze">quyền con người</span>.</li>
-          <li>Kế thừa giá trị hai bản tuyên ngôn tư sản: <span class="cloze">Tuyên ngôn Độc lập Mỹ 1776</span> và <span class="cloze">Tuyên ngôn Nhân quyền và Dân quyền Pháp 1791</span>.</li>
-          <li>Khái quát thành chân lý về quyền cơ bản của các dân tộc: bình đẳng, quyền sống, quyền tự do và mưu cầu hạnh phúc.</li>
-          <li>Vì vậy dân tộc Việt Nam cũng phải có quyền độc lập, tự do, bình đẳng như các dân tộc khác.</li>
+          <li><strong>Sự sáng tạo trong quan điểm của Hồ Chí Minh:</strong> Cách tiếp cận vấn đề độc lập dân tộc từ <span class="cloze">quyền con người</span> của Hồ Chí Minh.</li>
+          <li><span class="cloze">Tuyên ngôn Độc lập của nước Mỹ năm 1776</span>.</li>
+          <li><span class="cloze">Tuyên ngôn Nhân quyền và Dân quyền của Cách mạng Pháp năm 1791</span>.</li>
+          <li><strong>Kết luận:</strong> Từ giá trị hai bản tuyên ngôn độc lập của cách mạng tư sản, Hồ Chí Minh đã khái quát thành chân lý về quyền cơ bản của các dân tộc: quyền bình đẳng, quyền sống, quyền tự do và quyền mưu cầu hạnh phúc.</li>
+          <li>Vì vậy, dân tộc Việt Nam cũng phải có quyền độc lập, tự do, bình đẳng như các dân tộc khác trên thế giới.</li>
         </ul>
 
-        <h3>b. Độc lập thật sự, hoàn toàn và triệt để (2 tiêu chí)</h3>
+        <h3>b. Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để (bảo đảm 2 tiêu chí)</h3>
         <ul>
-          <li>Nước Việt Nam là của dân tộc Việt Nam, đầy đủ chủ quyền trên mọi lĩnh vực: chính trị, kinh tế, văn hóa, ngoại giao và toàn vẹn lãnh thổ (<span class="cloze">chính trị và kinh tế</span> quan trọng nhất).</li>
+          <li>Nước Việt Nam là của dân tộc Việt Nam. Dân tộc phải có đầy đủ chủ quyền quốc gia trên tất cả các lĩnh vực: kinh tế, chính trị, văn hóa, ngoại giao và toàn vẹn lãnh thổ. Độc lập về <span class="cloze">chính trị, kinh tế</span> quan trọng nhất.</li>
           <li>Độc lập triệt để phải thể hiện ở <span class="cloze">quyền tự quyết</span> của dân tộc.</li>
         </ul>
 
-        <h3>c. Gắn liền với thống nhất và toàn vẹn lãnh thổ</h3>
+        <h3>c. Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ</h3>
         <ul>
           <li>Là tư tưởng xuyên suốt cuộc đời hoạt động cách mạng của Hồ Chí Minh.</li>
           <li>Lãnh thổ là một trong những tiêu chí làm <span class="cloze">thước đo cho độc lập</span>.</li>
           <li>Là sự gắn liền, thống nhất lòng dân.</li>
         </ul>
 
-        <h3>d. Gắn liền với tự do, hạnh phúc của nhân dân</h3>
+        <h3>d. Độc lập dân tộc phải gắn liền tự do, hạnh phúc của nhân dân</h3>
         <ul>
-          <li>Mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội: <span class="cloze">dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc</span>.</li>
-          <li>Tự do, hạnh phúc, cơm no, áo ấm là khát vọng của nhân loại và là thước đo sự bền vững của độc lập.</li>
+          <li>Mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội: <span class="cloze">Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc</span>.</li>
+          <li>Tự do, hạnh phúc, cơm no, áo ấm là khát vọng của nhân loại, là thước đo sự bền vững của độc lập dân tộc.</li>
           <li>Dân tộc Việt Nam sẵn sàng hy sinh để bảo vệ nền độc lập khi bị đe dọa.</li>
         </ul>
       `
@@ -116,26 +117,55 @@ window.TTHCM_DATA = {
       outlineHtml: `
         <h3>a. Kiểm soát quyền lực nhà nước</h3>
         <ul>
-          <li><strong>Vì sao tất yếu:</strong> Giữ vững bản chất Nhà nước, bảo đảm hoạt động hiệu quả, phòng chống thoái hóa biến chất, bảo đảm mọi quyền lực thuộc về nhân dân.</li>
-          <li><strong>Ba hình thức kiểm soát:</strong>
+          <li><strong>Tại sao phải kiểm soát quyền lực nhà nước?</strong>
             <ul>
-              <li>Kiểm soát của Đảng (<span class="cloze">“khéo giám sát”</span>).</li>
-              <li>Kiểm soát của Nhà nước (phân công, phối hợp giữa các cơ quan quyền lực).</li>
-              <li>Kiểm soát của nhân dân (xây dựng cơ chế và nâng cao trình độ để dân giám sát).</li>
+              <li>Kiểm soát quyền lực nhà nước là tất yếu.</li>
+              <li>Để giữ vững bản chất của nhà nước, đảm bảo nhà nước hoạt động có hiệu quả, phòng chống thoái hóa, biến chất trong đội ngũ cán bộ nhà nước.</li>
+              <li>Để đảm bảo tất cả mọi quyền lực thuộc về nhân dân.</li>
+            </ul>
+          </li>
+          <li><strong>Hình thức kiểm soát quyền lực nhà nước:</strong>
+            <ul>
+              <li>Vai trò kiểm soát của Đảng (<span class="cloze">khéo giám sát</span>).</li>
+              <li>Vai trò kiểm soát của nhà nước (phải có sự phân công, phối hợp giữa các cơ quan quyền lực nhà nước).</li>
+              <li>Vai trò kiểm soát của nhân dân (phải xây dựng cơ chế để dân giám sát; dân phải có trình độ để giám sát).</li>
             </ul>
           </li>
         </ul>
 
-        <h3>b. Phòng, chống tiêu cực trong Nhà nước</h3>
+        <h3>b. Phòng, chống tiêu cực trong nhà nước</h3>
         <ul>
-          <li><strong>Ba nhóm tiêu cực:</strong>
+          <li><strong>Những tiêu cực cần phòng, chống để xây dựng nhà nước trong sạch, vững mạnh:</strong>
             <ul>
-              <li><span class="cloze">Đặc quyền, đặc lợi</span>: cửa quyền, hạch dịch, lạm quyền, vơ vét tư lợi.</li>
-              <li><span class="cloze">Tham ô, lãng phí, quan liêu</span>: lấy của công làm việc tư; lãng phí sức lao động, thời giờ, tiền của; xa rời thực tế, trọng hình thức.</li>
-              <li><span class="cloze">Tư túng, chia rẽ, kiêu ngạo</span>: kéo bè kéo cánh; gây mất đoàn kết; tự coi là “quan cách mạng”.</li>
+              <li><span class="cloze">Đặc quyền, đặc lợi</span>.</li>
+              <li><span class="cloze">Tham ô, lãng phí, quan liêu</span>.</li>
+              <li><span class="cloze">Tư túng, chia rẽ, kiêu ngạo</span>.</li>
             </ul>
           </li>
-          <li><strong>Năm biện pháp phòng, chống:</strong> Mở rộng dân chủ; hoàn thiện hệ thống pháp luật; công bằng trong thực thi pháp luật; nêu gương cán bộ; phát huy truyền thống dân tộc.</li>
+          <li><strong>Đặc quyền, đặc lợi:</strong> Là thói cậy mình là người trong cơ quan nhà nước, chính quyền để cửa quyền, hạch dịch với dân, lạm quyền, vơ vét tiền của làm lợi cho cá nhân.</li>
+          <li><strong>Tham ô, lãng phí, quan liêu:</strong>
+            <ul>
+              <li>Tham ô: là lấy của công dùng vào việc tư, quên cả thanh liêm, đạo đức.</li>
+              <li>Lãng phí: lãng phí sức lao động, thời giờ, tiền của.</li>
+              <li>Quan liêu: là không sát công việc thực tế, không theo dõi và giáo dục cán bộ, không gần gũi quần chúng, trọng hình thức mà không xem xét mọi mặt, không đi sâu vào từng vấn đề.</li>
+            </ul>
+          </li>
+          <li><strong>Tư túng, chia rẽ, kiêu ngạo:</strong>
+            <ul>
+              <li>“Tư túng” là tệ kéo bè, kéo cánh, tệ nạn bà con bạn hữu mình không tài năng gì cũng kéo vào chức này, chức nọ. Người có tài, đức, nhưng không vừa lòng mình thì đẩy ra ngoài.</li>
+              <li>“Chia rẽ” là hiện tượng gây mất đoàn kết, không biết cách làm cho mọi người hòa thuận với nhau.</li>
+              <li>“Kiêu ngạo” là tưởng mình ở trong cơ quan chính phủ là thần thánh rồi; cử chỉ lúc nào cũng vác mặt quan cách mạng, làm mất uy tín của Chính phủ.</li>
+            </ul>
+          </li>
+          <li><strong>Các biện pháp phòng, chống tiêu cực:</strong>
+            <ul>
+              <li>Mở rộng dân chủ.</li>
+              <li>Hoàn thiện hệ thống pháp luật.</li>
+              <li>Công bằng trong thực thi pháp luật.</li>
+              <li>Công tác nêu gương cán bộ.</li>
+              <li>Phát huy truyền thống dân tộc.</li>
+            </ul>
+          </li>
         </ul>
       `
     },
@@ -185,26 +215,43 @@ window.TTHCM_DATA = {
       `,
       outlineHtml: `
         <h3>a. Đảng Cộng sản Việt Nam ra đời là một tất yếu lịch sử</h3>
+        <p>Đảng Cộng sản Việt Nam ra đời là một tất yếu lịch sử vì xuất phát từ cơ sở thực tiễn và cơ sở lý luận:</p>
         <ul>
-          <li>Cơ sở thực tiễn: nguyên nhân thất bại của các phong trào yêu nước Việt Nam; bài học từ Công xã Pari, Cách mạng Pháp, Cách mạng Tân Hợi, Cách mạng Tháng Mười Nga.</li>
-          <li>Cơ sở lý luận: theo chủ nghĩa Mác - Lênin, giai cấp vô sản chỉ giành thắng lợi khi thành lập Đảng Cộng sản.</li>
-          <li>Cách mạng cần có một tổ chức lãnh đạo để xác định hệ tư tưởng, đường lối, mục tiêu, phương pháp và tập hợp lực lượng trong nước lẫn quốc tế.</li>
+          <li>Nguyên nhân thất bại của các phong trào yêu nước Việt Nam.</li>
+          <li>Bài học thành công, thất bại của các cuộc cách mạng thế giới: <span class="cloze">Công xã Pari, Cách mạng Pháp, Cách mạng Tân Hợi, Cách mạng Tháng Mười Nga</span>.</li>
+          <li>Từ sự chỉ dẫn của chủ nghĩa Mác - Lênin: giai cấp vô sản chỉ có thể giành thắng lợi trong thực hiện cách mạng khi thành lập Đảng Cộng sản.</li>
+          <li>Cho nên cách mạng cần <strong>phải có một tổ chức để lãnh đạo</strong>:
+            <ul>
+              <li>Hệ tư tưởng; đường lối, mục tiêu, phương pháp.</li>
+              <li>Tập hợp, tổ chức lực lượng trong nước và quốc tế.</li>
+            </ul>
+          </li>
+          <li>Vì vậy: Đảng ra đời là một tất yếu lịch sử. Và Đảng Cộng sản Việt Nam ra đời để lãnh đạo cách mạng Việt Nam.</li>
         </ul>
 
         <h3>b. Vai trò của Đảng Cộng sản Việt Nam</h3>
         <ul>
-          <li>Lựa chọn con đường, mục tiêu, phương pháp cách mạng.</li>
-          <li>Tập hợp, tổ chức lực lượng trong nước và quốc tế.</li>
-          <li>Đội ngũ đảng viên: người ưu tú nhất, vững lý luận, đi đầu thực tiễn, làm cầu nối giữa Đảng, Chính phủ và nhân dân.</li>
-          <li>Kiểm tra, giám sát: xem chỉ thị, nghị quyết có được thi hành đúng không; phải dân chủ, khách quan, thận trọng, đúng đường lối quần chúng và nhân văn.</li>
+          <li><strong>Vai trò lãnh đạo của Đảng:</strong> Đảng lãnh đạo bằng:
+            <ul>
+              <li>Lựa chọn con đường, mục tiêu, phương pháp.</li>
+              <li>Tập hợp, tổ chức lực lượng trong nước và quốc tế, thực hiện các mục tiêu của Đảng.</li>
+            </ul>
+          </li>
+          <li><strong>Đội ngũ đảng viên:</strong> Là những người ưu tú nhất, hiểu biết lý luận và đi đầu trong các phong trào thực tiễn; là đội ngũ giữ vị trí quan trọng trong các tổ chức, cầu nối giữa Đảng, Chính phủ và nhân dân.</li>
+          <li><strong>Kiểm tra, giám sát:</strong> Để biết các chỉ thị, nghị quyết có được thi hành không? Thi hành có đúng không? Xác định “kiểm soát” để biết ai ra sức làm, ai làm qua chuyện. Thực hiện kiểm tra, giám sát phải <span class="cloze">dân chủ, khách quan, thận trọng, đi đúng đường lối quần chúng, phải thật sự nhân văn</span>.</li>
         </ul>
 
         <h3>c. Vai trò của Đảng trong đổi mới hiện nay</h3>
         <ul>
-          <li>Là <span class="cloze">lực lượng lãnh đạo duy nhất</span>, nhân tố quyết định thành công của công cuộc đổi mới.</li>
-          <li><strong>Thuận lợi:</strong> tập trung tối đa nguồn lực phát triển; tạo ổn định xã hội.</li>
-          <li><strong>Nguy cơ:</strong> sai lầm đường lối; độc đoán, chuyên quyền, bảo thủ, tha hóa; xa dân, thiếu dân chủ; chống phá từ bên ngoài.</li>
-          <li>Nhiệm vụ: xây dựng Đảng trong sạch, vững mạnh trên tất cả các phương diện.</li>
+          <li>Đảng là <span class="cloze">lực lượng lãnh đạo duy nhất</span>.</li>
+          <li>Là nhân tố quyết định thành công của công cuộc đổi mới.</li>
+          <li>Khi Đảng là lực lượng lãnh đạo duy nhất sẽ có thuận lợi và đối mặt với nhiều nguy cơ:
+            <ul>
+              <li><strong>Thuận lợi:</strong> Tập trung tối đa nguồn lực để phát triển; tạo sự ổn định của xã hội.</li>
+              <li><strong>Nguy cơ:</strong> Sai lầm trong xây dựng đường lối, chủ trương, chính sách; độc đoán, chuyên quyền, chủ quan duy ý chí, bảo thủ, tha hóa; xa dân, không dân chủ, không tập hợp được lực lượng; sự chống phá từ bên ngoài.</li>
+            </ul>
+          </li>
+          <li>Vấn đề đặt ra là phải xây dựng Đảng thật sự trong sạch, vững mạnh ở tất cả các phương diện: xác định đường lối, chiến lược, sách lược; tổ chức, tập hợp lực lượng; xây dựng đội ngũ cán bộ, đảng viên; kiểm tra, giám sát.</li>
         </ul>
       `
     },
@@ -242,9 +289,9 @@ window.TTHCM_DATA = {
       outlineHtml: `
         <h3>a. Chủ thể của khối đại đoàn kết dân tộc</h3>
         <ul>
-          <li>Chủ thể là <span class="cloze">Toàn dân</span>: mọi người dân Việt Nam, chỉ trừ bọn Việt gian bán nước.</li>
-          <li>Phải tập hợp, đoàn kết tối đa toàn dân vào một khối thống nhất.</li>
-          <li>Gồm lực lượng đông đảo nhất có chung lòng yêu nước:
+          <li>Chủ thể của khối đại đoàn kết dân tộc là <span class="cloze">Toàn dân</span>: Là mọi người dân Việt Nam, chỉ trừ bọn Việt gian bán nước. “Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không phân chia tôn giáo, đảng phái, dân tộc...”; “Người có tài, có đức, có sức, có lòng phụng sự Tổ quốc thì ta đoàn kết với họ”.</li>
+          <li>Đại đoàn kết toàn dân tộc là phải tập hợp, đoàn kết được tối đa toàn dân vào một khối thống nhất.</li>
+          <li>Chủ trương đoàn kết toàn dân gồm lực lượng đông đảo nhất, có chung sức mạnh của lòng yêu nước gồm:
             <ul>
               <li>Mọi tầng lớp, giai cấp, dân tộc, đảng phái.</li>
               <li>Các tôn giáo.</li>
@@ -257,8 +304,19 @@ window.TTHCM_DATA = {
 
         <h3>b. Nền tảng của khối đại đoàn kết dân tộc</h3>
         <ul>
-          <li>Liên minh <span class="cloze">công - nông - trí</span>: công, nông là gốc; học trò nhỏ, nhà buôn nhỏ, điền chủ nhỏ là bầu bạn; trung, tiểu địa chủ và tư sản An Nam chưa lộ phản cách mạng thì lợi dụng hoặc làm trung lập.</li>
-          <li>Yếu tố <span class="cloze">“hạt nhân”</span>: sự đoàn kết thống nhất trong Đảng là điều kiện củng cố đại đoàn kết toàn dân tộc.</li>
+          <li>Nền tảng là liên minh <span class="cloze">công - nông - trí</span>, trong đó xác định:
+            <ul>
+              <li>Công, nông là gốc, là chủ của cách mạng.</li>
+              <li>Học trò nhỏ, nhà buôn nhỏ, điền chủ nhỏ là bầu bạn của cách mạng.</li>
+              <li>Trung, tiểu địa chủ và tư sản An Nam nếu chưa lộ rõ phản cách mạng thì phải lợi dụng họ hoặc ít nhất cũng làm cho họ đứng trung lập.</li>
+            </ul>
+          </li>
+          <li>Phải đặc biệt chú trọng yếu tố <span class="cloze">“hạt nhân”</span> là sự đoàn kết thống nhất trong Đảng:
+            <ul>
+              <li>Sự đoàn kết của Đảng càng được củng cố thì sự đoàn kết toàn dân tộc càng được tăng cường.</li>
+              <li>Sự gắn bó máu thịt giữa Đảng và nhân dân tạo nên sức mạnh bên trong của cách mạng, đưa cách mạng tới thắng lợi cuối cùng.</li>
+            </ul>
+          </li>
         </ul>
       `
     },
@@ -295,12 +353,38 @@ window.TTHCM_DATA = {
         <p>Đây là nguyên tắc trung tâm của mọi hoạt động văn hóa theo tư tưởng Hồ Chí Minh: văn hóa phải <span class="cloze">xuất phát từ nhân dân, vì lợi ích của nhân dân và do nhân dân xây dựng nên</span>. Hoạt động văn hóa cần trả lời rõ ba câu hỏi: phục vụ ai, nhằm mục đích gì và thể hiện thế nào. Các tác phẩm và sinh hoạt văn hóa phải chân thực, sinh động, dễ hiểu, phù hợp với trình độ tiếp nhận của quần chúng, đồng thời trân trọng và phát huy sức sáng tạo của nhân dân.</p>
       `,
       outlineHtml: `
-        <h3>Bốn vai trò của văn hóa theo Hồ Chí Minh</h3>
+        <h3>1. Văn hóa là mục tiêu của sự nghiệp cách mạng</h3>
         <ul>
-          <li><strong>1. <span class="cloze">Văn hóa là mục tiêu</span>:</strong> Gắn liền độc lập dân tộc và chủ nghĩa xã hội; xây dựng nền văn hóa mới trên các mặt tâm lý, luân lý, xã hội, chính trị, kinh tế; thước đo phát triển toàn diện con người.</li>
-          <li><strong>2. <span class="cloze">Văn hóa là động lực</span>:</strong> Nguồn lực nội sinh qua 4 mặt: chính trị, văn nghệ, giáo dục (“một dân tộc dốt là một dân tộc yếu”), đạo đức - pháp luật - lối sống.</li>
-          <li><strong>3. <span class="cloze">Văn hóa là một mặt trận</span>:</strong> Ngang hàng mặt trận chính trị, kinh tế, quân sự; chống lạc hậu, tham ô, lãng phí; văn nghệ sĩ là chiến sĩ, tác phẩm là vũ khí.</li>
-          <li><strong>4. <span class="cloze">Văn hóa phục vụ quần chúng nhân dân</span>:</strong> Xuất phát từ nhân dân, vì nhân dân, do nhân dân; trả lời rõ phục vụ ai, nhằm mục đích gì, thể hiện thế nào.</li>
+          <li><strong>Mục tiêu gắn liền với sự nghiệp cách mạng chung:</strong> Theo Hồ Chí Minh, mục tiêu tổng quát của cách mạng Việt Nam là độc lập dân tộc gắn liền với chủ nghĩa xã hội, hướng tới xã hội “dân giàu, nước mạnh, dân chủ, công bằng, văn minh”. Trong tiến trình đó, xây dựng nền văn hóa mới là một bộ phận cấu thành mục tiêu cách mạng, không tách rời mục tiêu chính trị và kinh tế.</li>
+          <li><strong>Cụ thể hóa mục tiêu qua từng giai đoạn và phương diện đời sống:</strong> Thời kỳ trước Cách mạng Tháng Tám 1945 (trong Đề cương về văn hóa Việt Nam và các quan điểm của Người), mục tiêu xây dựng nền văn hóa mới được đặt ra trên các mặt: <span class="cloze">tâm lý, luân lý, xã hội, chính trị, kinh tế</span>. Sau khi giành độc lập, văn hóa hướng tới xóa bỏ tàn dư nô dịch, lạc hậu, xây dựng đời sống vật chất và tinh thần ngày càng cao cho nhân dân.</li>
+          <li><strong>Ý nghĩa của việc xác định văn hóa là mục tiêu:</strong> Khẳng định sự phát triển toàn diện của con người và xã hội mới chính là thước đo giá trị của thành quả cách mạng, tránh lối phát triển phiến diện chỉ chú trọng tăng trưởng kinh tế hay kỹ thuật.</li>
+        </ul>
+
+        <h3>2. Văn hóa là động lực của sự nghiệp cách mạng</h3>
+        <ul>
+          <li><strong>Vai trò động lực:</strong> Văn hóa không chỉ là đích đến mà còn là nguồn lực nội sinh thúc đẩy công cuộc đấu tranh giải phóng dân tộc và xây dựng chủ nghĩa xã hội.</li>
+          <li><strong>Các bộ phận tạo nên động lực văn hóa:</strong> Động lực văn hóa thể hiện qua nhiều phương diện:
+            <ul>
+              <li><strong>Động lực chính trị:</strong> Định hướng tư tưởng, khơi dậy tinh thần độc lập, tự cường, tự chủ và ý chí phấn đấu của nhân dân.</li>
+              <li><strong>Động lực văn nghệ:</strong> Bồi dưỡng lý tưởng, tình cảm cách mạng, niềm tin vào thắng lợi và khơi dậy lòng yêu nước, nhân ái.</li>
+              <li><strong>Động lực giáo dục:</strong> Nâng cao dân trí, đào tạo con người có tri thức và năng lực lao động; Hồ Chí Minh nhấn mạnh <span class="cloze">“một dân tộc dốt là một dân tộc yếu”</span> và yêu cầu chống giặc dốt song hành với giặc đói, giặc ngoại xâm.</li>
+              <li><strong>Động lực đạo đức, pháp luật và lối sống:</strong> Hình thành phẩm chất trong sáng, ý thức trách nhiệm, kỷ cương xã hội và lối sống lành mạnh.</li>
+            </ul>
+          </li>
+          <li><strong>Mối quan hệ biện chứng với các động lực khác:</strong> Động lực văn hóa tác động qua lại với động lực kinh tế, chính trị, khoa học - kỹ thuật; khi văn hóa được phát huy đúng hướng sẽ củng cố khối đại đoàn kết toàn dân và tăng sức bền cho phát triển xã hội.</li>
+        </ul>
+
+        <h3>3. Văn hóa là một mặt trận</h3>
+        <ul>
+          <li><strong>Tầm quan trọng ngang hàng với các mặt trận khác:</strong> Hồ Chí Minh coi văn hóa - tư tưởng là một mặt trận lớn, có vị trí quan trọng như mặt trận chính trị, kinh tế, quân sự trong đấu tranh cách mạng và kiến thiết đất nước.</li>
+          <li><strong>Nội dung đấu tranh trên mặt trận văn hóa:</strong> Đấu tranh chống tư tưởng lạc hậu, nô dịch, thực dân, phong kiến; phê phán các thói hư tật xấu như tham ô, lười biếng, lãng phí, quan liêu; đồng thời xây dựng và lan tỏa những giá trị tiến bộ, nhân văn, <span class="cloze">chân - thiện - mỹ</span>.</li>
+          <li><strong>Vai trò của người làm văn hóa:</strong> Coi văn nghệ sĩ là <span class="cloze">chiến sĩ</span> trên mặt trận ấy, tác phẩm là <span class="cloze">vũ khí sắc bén</span>. Người làm văn hóa cần có lập trường tư tưởng vững vàng, bám sát thực tiễn đời sống và đặt lợi ích của Tổ quốc, của nhân dân lên trên hết.</li>
+        </ul>
+
+        <h3>4. Văn hóa phục vụ quần chúng nhân dân</h3>
+        <ul>
+          <li><strong>Nguyên tắc trung tâm của mọi hoạt động văn hóa:</strong> Hồ Chí Minh khẳng định văn hóa phải phục vụ quần chúng nhân dân, tức là <span class="cloze">xuất phát từ nhân dân, vì lợi ích của nhân dân và do nhân dân xây dựng nên</span>.</li>
+          <li><strong>Yêu cầu về đối tượng, nội dung và hình thức thể hiện:</strong> Hoạt động văn hóa cần trả lời rõ ràng các câu hỏi: phục vụ ai, nhằm mục đích gì và thể hiện thế nào. Tác phẩm, sinh hoạt văn hóa phải chân thực, sinh động, dễ hiểu, phù hợp trình độ tiếp nhận của quần chúng, đồng thời trân trọng và phát huy sáng tạo dân gian của nhân dân.</li>
         </ul>
       `
     },
@@ -352,27 +436,68 @@ window.TTHCM_DATA = {
       outlineHtml: `
         <h3>a. Vị trí, vai trò</h3>
         <ul>
-          <li>Là nội dung cốt lõi của đạo đức cách mạng; phẩm chất được bàn đến nhiều nhất; kế thừa đạo đức truyền thống trong điều kiện mới.</li>
+          <li>Là <span class="cloze">nội dung cốt lõi</span> của đạo đức cách mạng.</li>
+          <li>Là phẩm chất đạo đức được bàn đến nhiều nhất.</li>
+          <li>Là sự kế thừa đạo đức truyền thống trong điều kiện mới.</li>
         </ul>
 
-        <h3>b. Nội dung 5 chuẩn mực</h3>
+        <h3>b. Nội dung</h3>
         <ul>
-          <li><strong>Cần:</strong> siêng năng, có kế hoạch, sáng tạo, năng suất cao, tự lực cánh sinh.</li>
-          <li><strong>Kiệm:</strong> tiết kiệm thì giờ, sức lực, tiền của; không xa xỉ nhưng không bủn xỉn.</li>
-          <li><strong>Liêm:</strong> trong sạch, không tham lam; giữ gìn của công.</li>
-          <li><strong>Chính:</strong> thẳng thắn, đứng đắn trong 3 mối quan hệ: <span class="cloze">Đối với mình</span> (không tự kiêu), <span class="cloze">Đối với người</span> (không nịnh trên, khinh dưới), <span class="cloze">Đối với việc</span> (việc công lên trên việc tư).</li>
-          <li><strong>Chí công vô tư:</strong> công bằng, công tâm, vì lợi ích chung, chống chủ nghĩa cá nhân.</li>
+          <li><strong>Cần:</strong>
+            <ul>
+              <li>Là cần cù, siêng năng, chăm chỉ, cố gắng.</li>
+              <li>Cần đi liền với chuyên, tức là làm việc phải có kế hoạch, sáng tạo, có năng suất cao.</li>
+              <li>Lao động với tinh thần tự lực cánh sinh, không lười biếng, ỷ lại, không dựa dẫm.</li>
+            </ul>
+          </li>
+          <li><strong>Kiệm:</strong>
+            <ul>
+              <li>Là tiết kiệm, không xa xỉ, hoang phí, không bừa bãi, phô trương hình thức, không liên hoan chè chén lu bù.</li>
+              <li>Tiết kiệm thì giờ, tiền bạc của dân, của nước và của chính bản thân mình.</li>
+              <li>Tiết kiệm không có nghĩa là bủn xỉn. Khi không nên tiêu xài thì một xu cũng không tiêu. Khi có việc đáng làm, việc ích lợi cho đồng bào, Tổ quốc thì dù bao nhiêu công, tốn bao nhiêu của cũng vui lòng.</li>
+            </ul>
+          </li>
+          <li><strong>Liêm:</strong>
+            <ul>
+              <li>Là trong sạch, không tham lam địa vị, tiền tài, sung sướng, không ham người khác giúp mình, không tham sống, sợ chết, chỉ ham học, ham làm, ham tiến bộ, ham năng suất lao động.</li>
+              <li>Luôn tôn trọng, giữ gìn của công.</li>
+              <li>Không xâm phạm một đồng xu, hạt thóc của Nhà nước, của nhân dân.</li>
+            </ul>
+          </li>
+          <li><strong>Chính:</strong>
+            <ul>
+              <li>Là thẳng thắn, thật thà, đứng đắn. Chính là không tà, không gian xảo, lừa lọc, tư lợi cá nhân.</li>
+              <li>Chính được biểu hiện trong 3 mối quan hệ:
+                <ul>
+                  <li><strong><span class="cloze">Đối với mình</span>:</strong> Không tự cao, tự đại, phải luôn chịu khó học tập, tự kiểm điểm để tiến bộ.</li>
+                  <li><strong><span class="cloze">Đối với người</span>:</strong> Tôn trọng, yêu thương, giúp đỡ con người. Không nịnh hót người trên, không coi khinh người dưới.</li>
+                  <li><strong><span class="cloze">Đối với việc</span>:</strong> Để việc công lên trên việc tư.</li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><strong>Chí công vô tư:</strong>
+            <ul>
+              <li>Là công bằng, công tâm, không thiên tư, thiên vị.</li>
+              <li>Là không nghĩ đến mình trước mà chỉ biết đến Đảng, vì dân tộc.</li>
+              <li>Tinh thần mình vì mọi người. Nêu cao chủ nghĩa tập thể, trừ bỏ chủ nghĩa cá nhân.</li>
+            </ul>
+          </li>
         </ul>
 
-        <h3>c. Mối quan hệ</h3>
+        <h3>c. Mối quan hệ giữa Cần, Kiệm, Liêm, Chính</h3>
         <ul>
-          <li>Cần, Kiệm đi đôi như <span class="cloze">hai chân của con người</span>; Liêm đi đôi với Kiệm; Cần, Kiệm, Liêm là gốc rễ của Chính.</li>
-          <li>Cần, Kiệm, Liêm, Chính dẫn tới Chí công vô tư và ngược lại.</li>
+          <li>Cần, Kiệm phải đi đôi với nhau giống như <span class="cloze">hai chân của một con người</span>. Có Cần mới có Kiệm, có Kiệm mới có Cần.</li>
+          <li>Chữ Liêm phải đi đôi với chữ Kiệm.</li>
+          <li>Chữ Cần, chữ Kiệm, chữ Liêm phải đi với chữ Chính, là gốc, rễ của Chính.</li>
+          <li>Cần, Kiệm, Liêm, Chính sẽ dẫn đến Chí công vô tư và ngược lại, đã Chí công vô tư, một lòng một dạ vì dân, vì nước thì nhất định sẽ thực hiện được Cần, Kiệm, Liêm, Chính.</li>
         </ul>
 
         <h3>d. Ý nghĩa</h3>
         <ul>
-          <li>Đối với cá nhân (vững vàng trước thử thách), đối với Đảng (tạo sức mạnh hoàn thành nhiệm vụ), đối với dân tộc (thước đo văn minh, tiến bộ).</li>
+          <li><strong>Đối với cá nhân:</strong> Bồi dưỡng Cần, Kiệm, Liêm, Chính, Chí công vô tư giúp cho người cán bộ, đảng viên vững vàng trước mọi khó khăn, thử thách và hoàn thành nhiệm vụ được giao.</li>
+          <li><strong>Đối với Đảng:</strong> Thực hiện Cần, Kiệm, Liêm, Chính, Chí công vô tư tạo ra sức mạnh cho Đảng, giúp Đảng hoàn thành nhiệm vụ trước giai cấp và dân tộc.</li>
+          <li><strong>Đối với dân tộc:</strong> Là thước đo văn minh, tiến bộ của một dân tộc.</li>
         </ul>
       `
     }
