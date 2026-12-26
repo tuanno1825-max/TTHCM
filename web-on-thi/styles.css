@@ -25,6 +25,9 @@
   --warning-soft: #fffbeb;
   --cloze-bg: #e5ebf3;
   --cloze-border: #c5d0e0;
+  --outline-hl-bg: #fef3c7;
+  --outline-hl-border: #f59e0b;
+  --outline-hl-text: #78350f;
   --header-bg: rgba(250, 251, 253, 0.94);
 
   --radius-sm: 6px;
@@ -52,6 +55,9 @@
   --warning-soft: rgba(251, 191, 36, 0.12);
   --cloze-bg: #263245;
   --cloze-border: #3a4a63;
+  --outline-hl-bg: rgba(251, 191, 36, 0.18);
+  --outline-hl-border: rgba(251, 191, 36, 0.55);
+  --outline-hl-text: #fde68a;
   --header-bg: rgba(15, 20, 28, 0.94);
 }
 
@@ -737,8 +743,14 @@ button {
 }
 
 .prose-container strong {
-  font-weight: 600;
-  color: var(--text);
+  font-weight: 700;
+  color: var(--outline-hl-text);
+  background-color: var(--outline-hl-bg);
+  border: 1px solid var(--outline-hl-border);
+  border-radius: 5px;
+  padding: 0.06em 0.32em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 .quote-block {
