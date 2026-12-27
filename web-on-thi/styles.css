@@ -757,6 +757,16 @@ button {
   -webkit-box-decoration-break: clone;
 }
 
+/* Keep Vận dụng bold text clean without yellow boxes */
+#apply-body strong {
+  font-weight: 700;
+  color: var(--text);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
 /* Click-to-reveal masking for yellow outline boxes */
 .mask-yellow-active strong {
   cursor: pointer;
