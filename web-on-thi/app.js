@@ -353,88 +353,19 @@
     syncRevealAllButton(containerEl, revealBtnEl);
   }
 
-  function normalizeForCompare(str) {
-    return (str || "")
-      .toLowerCase()
-      .replace(/[.,;:!?“”"'()\-–—]/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-
-  function isFillMatch(userText, expectedText) {
-    const u = normalizeForCompare(userText);
-    const e = normalizeForCompare(expectedText);
-    if (!u || !e) return false;
-    if (u === e) return true;
-    const uWords = new Set(u.split(" "));
-    const eWords = e.split(" ");
-    const hit = eWords.filter((w) => uWords.has(w)).length;
-    return hit / eWords.length >= 0.8 && u.split(" ").length >= Math.floor(eWords.length * 0.65);
-  }
-
-  function checkSingleFillWrap(wrap) {
-    const input = wrap.querySelector(".fill-blank-input");
-    const ansEl = wrap.querySelector(".fill-blank-answer");
-    const expected = wrap.dataset.expected || "";
-    const ok = isFillMatch(input.value, expected);
-    input.classList.toggle("is-correct", ok);
-    input.classList.toggle("is-wrong", !ok);
-    ansEl.hidden = ok && normalizeForCompare(input.value) === normalizeForCompare(expected);
-  }
-
-  function activateTheoryFillMode(bodyEl, checkAllBtn) {
-    const strongs = Array.from(bodyEl.querySelectorAll("strong"));
-    strongs.forEach((el) => {
-      const expected = el.textContent.trim();
-      if (!expected) return;
-
-      const wrap = document.createElement("span");
-      wrap.className = "fill-blank-wrap";
-      wrap.dataset.expected = expected;
-
-      const input = document.createElement("input");
-      input.type = "text";
-      input.className = "fill-blank-input";
-      const chars = Math.min(Math.max(expected.length + 2, 16), 54);
-      input.style.width = `min(${chars}ch, 100%)`;
-      input.placeholder = "Điền lại sườn ý...";
-      input.setAttribute("aria-label", "Điền lại sườn ý");
-
-      const peekBtn = document.createElement("button");
-      peekBtn.type = "button";
-      peekBtn.className = "fill-blank-btn";
-      peekBtn.textContent = "Xem";
-
-      const ansEl = document.createElement("span");
-      ansEl.className = "fill-blank-answer";
-      ansEl.textContent = expected;
-      ansEl.hidden = true;
-
-      input.addEventListener("input", () => {
-        input.classList.remove("is-correct", "is-wrong");
-      });
-
-      input.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") {
-          e.preventDefault();
-          checkSingleFillWrap(wrap);
-        }
-      });
-
-      peekBtn.addEventListener("click", () => {
-        const show = ansEl.hidden;
-        ansEl.hidden = !show;
-        peekBtn.textContent = show ? "Ẩn" : "Xem";
-      });
-
-      wrap.appendChild(input);
-      wrap.appendChild(peekBtn);
-      wrap.appendChild(ansEl);
-      el.replaceWith(wrap);
-    });
-
-    checkAllBtn.hidden = false;
-    checkAllBtn.textContent = "Kiểm tra tất cả";
+  function syncYellowRevealButton(containerEl, revealBtnEl) {
+    if (!containerEl.classList.contains("mask-yellow-active")) {
+      revealBtnEl.hidden = true;
+      return;
+    }
+    const items = containerEl.querySelectorAll("strong");
+    if (!items.length) {
+      revealBtnEl.hidden = true;
+      return;
+    }
+    const allRevealed = Array.from(items).every((el) => el.classList.contains("is-revealed"));
+    revealBtnEl.hidden = false;
+    revealBtnEl.textContent = allRevealed ? "Che lại tất cả" : "Hiện tất cả";
   }
 
   function renderTheoryView() {
@@ -456,7 +387,7 @@
     const fillWrap = document.getElementById("theory-fill-toggle-wrap");
     const fillToggle = document.getElementById("theory-fill-toggle");
     const clozeToggle = document.getElementById("theory-cloze-toggle");
-    const checkAllBtn = document.getElementById("theory-check-fill-all");
+    const revealBtn = document.getElementById("theory-reveal-all");
 
     fillWrap.hidden = !isFullMode;
     if (!isFullMode) state.theoryFill = false;
@@ -467,11 +398,13 @@
     bodyEl.innerHTML = isFullMode ? item.fullHtml : item.outlineHtml;
 
     if (state.theoryFill && isFullMode) {
-      resetClozeView(bodyEl, document.getElementById("theory-reveal-all"), false);
-      activateTheoryFillMode(bodyEl, checkAllBtn);
+      bodyEl.classList.remove("cloze-active");
+      bodyEl.classList.add("mask-yellow-active");
+      bodyEl.querySelectorAll("strong").forEach((el) => el.classList.remove("is-revealed"));
+      syncYellowRevealButton(bodyEl, revealBtn);
     } else {
-      checkAllBtn.hidden = true;
-      resetClozeView(bodyEl, document.getElementById("theory-reveal-all"), state.theoryCloze);
+      bodyEl.classList.remove("mask-yellow-active");
+      resetClozeView(bodyEl, revealBtn, state.theoryCloze);
     }
 
     const curStatus = state.theoryStatus[item.id] || "todo";
@@ -929,17 +862,14 @@
       renderTheoryView();
     });
 
-    document.getElementById("theory-check-fill-all").addEventListener("click", () => {
-      const wraps = Array.from(document.querySelectorAll("#theory-body .fill-blank-wrap"));
-      wraps.forEach((w) => {
-        checkSingleFillWrap(w);
-        const btn = w.querySelector(".fill-blank-btn");
-        const ans = w.querySelector(".fill-blank-answer");
-        if (btn && ans) btn.textContent = ans.hidden ? "Xem" : "Ẩn";
-      });
-    });
-
     document.getElementById("theory-body").addEventListener("click", (e) => {
+      if (e.currentTarget.classList.contains("mask-yellow-active")) {
+        const strongTarget = e.target.closest("strong");
+        if (!strongTarget) return;
+        strongTarget.classList.toggle("is-revealed");
+        syncYellowRevealButton(e.currentTarget, document.getElementById("theory-reveal-all"));
+        return;
+      }
       const target = e.target.closest(".cloze");
       if (!target) return;
       if (!e.currentTarget.classList.contains("cloze-active")) return;
@@ -949,10 +879,18 @@
 
     document.getElementById("theory-reveal-all").addEventListener("click", () => {
       const bodyEl = document.getElementById("theory-body");
+      const revealBtn = document.getElementById("theory-reveal-all");
+      if (bodyEl.classList.contains("mask-yellow-active")) {
+        const items = Array.from(bodyEl.querySelectorAll("strong"));
+        const allRevealed = items.length > 0 && items.every((el) => el.classList.contains("is-revealed"));
+        items.forEach((el) => el.classList.toggle("is-revealed", !allRevealed));
+        syncYellowRevealButton(bodyEl, revealBtn);
+        return;
+      }
       const items = Array.from(bodyEl.querySelectorAll(".cloze"));
       const allRevealed = items.length > 0 && items.every((el) => el.classList.contains("is-revealed"));
       items.forEach((el) => el.classList.toggle("is-revealed", !allRevealed));
-      syncRevealAllButton(bodyEl, document.getElementById("theory-reveal-all"));
+      syncRevealAllButton(bodyEl, revealBtn);
     });
 
     document.querySelectorAll("#theory-status-group [data-status]").forEach((btn) => {

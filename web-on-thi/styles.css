@@ -757,83 +757,28 @@ button {
   -webkit-box-decoration-break: clone;
 }
 
-/* Fill-in-the-blank mode for yellow outline boxes */
-.fill-blank-wrap {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.35rem;
-  vertical-align: middle;
-  max-width: 100%;
-  margin: 0.1rem 0;
+/* Click-to-reveal masking for yellow outline boxes */
+.mask-yellow-active strong {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease), border-color 160ms var(--ease);
 }
 
-.fill-blank-input {
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
-  line-height: 1.4;
-  padding: 0.25rem 0.55rem;
-  border-radius: 5px;
-  border: 1.5px dashed var(--outline-hl-border);
-  background-color: var(--surface-elevated);
-  color: var(--text);
-  min-width: 150px;
-  max-width: 100%;
-  transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
+.mask-yellow-active strong:not(.is-revealed) {
+  background-color: var(--cloze-bg);
+  border-color: var(--outline-hl-border);
+  border-style: dashed;
+  color: transparent;
 }
 
-.fill-blank-input:focus {
-  outline: none;
-  border-style: solid;
+.mask-yellow-active strong:not(.is-revealed) * {
+  color: transparent;
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.mask-yellow-active strong:not(.is-revealed):hover {
   border-color: var(--accent);
-}
-
-.fill-blank-input.is-correct {
-  border-style: solid;
-  border-color: var(--success);
-  background-color: var(--success-soft);
-  color: var(--success);
-  font-weight: 600;
-}
-
-.fill-blank-input.is-wrong {
-  border-style: solid;
-  border-color: var(--accent);
-  background-color: var(--accent-soft);
-}
-
-.fill-blank-btn {
-  border: 1px solid var(--border);
-  background-color: var(--surface);
-  color: var(--text-muted);
-  border-radius: 4px;
-  padding: 0.2rem 0.45rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  line-height: 1.2;
-  transition: color 140ms var(--ease), border-color 140ms var(--ease), background-color 140ms var(--ease);
-}
-
-.fill-blank-btn:hover {
-  color: var(--text);
-  border-color: var(--text-muted);
-}
-
-.fill-blank-answer {
-  display: inline;
-  font-weight: 700;
-  font-size: var(--text-sm);
-  color: var(--outline-hl-text);
-  background-color: var(--outline-hl-bg);
-  border: 1px solid var(--outline-hl-border);
-  border-radius: 5px;
-  padding: 0.08em 0.35em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-.fill-blank-answer[hidden] {
-  display: none;
 }
 
 .quote-block {
